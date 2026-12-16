@@ -1,0 +1,15 @@
+# Competition data is not redistributed (see each project's data/README.md)
+data/*.csv
+**/data/*.csv
+
+# Generated figures and Kaggle submissions
+outputs/
+**/outputs/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+venv/
+.DS_Store
