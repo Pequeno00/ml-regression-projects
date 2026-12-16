@@ -1,0 +1,12 @@
+# Versions used to produce the saved outputs (Google Colab, 2026).
+# scikit-learn is pinned: the high-degree polynomial models in the three-body notebook are
+# numerically ill-conditioned, and newer scikit-learn versions give different results.
+numpy>=2.0
+pandas>=2.2
+scipy==1.16.3
+scikit-learn==1.6.1
+matplotlib>=3.9
+seaborn>=0.13
+missingno>=0.5
+catboost>=1.2
+jupyter
